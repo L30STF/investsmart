@@ -10,6 +10,7 @@
 	</parent>
 	<groupId>com.investsmart</groupId>
 	<artifactId>investsmart-backend</artifactId>
+	<version>0.0.1-SNAPSHOT</version>
 	<name>investsmart-backend</name>
 	<description>InvestSmart API: investment portfolio management and simulation</description>
 	<licenses>
