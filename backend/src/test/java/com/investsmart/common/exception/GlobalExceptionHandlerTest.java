@@ -12,7 +12,9 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-@WebMvcTest(GlobalExceptionHandlerTest.ThrowingController.class)
+@WebMvcTest(
+        controllers = GlobalExceptionHandlerTest.ThrowingController.class,
+        properties = "logging.level.com.investsmart.common.exception.GlobalExceptionHandler=OFF")
 @Import(GlobalExceptionHandlerTest.ThrowingController.class)
 class GlobalExceptionHandlerTest {
 

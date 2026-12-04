@@ -1,0 +1,8 @@
+# Test-only overrides, activated by @IntegrationTest.
+# These datasource values are placeholders: Testcontainers (@ServiceConnection)
+# replaces them with the connection details of the throwaway PostgreSQL container.
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/test
+    username: test
+    password: test
