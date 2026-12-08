@@ -1,3 +1,3 @@
 # Test-only overrides, activated by @IntegrationTest.
 # The datasource needs no configuration here: Testcontainers (@ServiceConnection)
-# supplies the connection details of the throwaway PostgreSQL container.
+# supplies the connection details of the throwaway PostgreSQL container. 
