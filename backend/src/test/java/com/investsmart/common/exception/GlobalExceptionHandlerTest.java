@@ -2,6 +2,7 @@ package com.investsmart.common.exception;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
+import com.investsmart.config.SecurityConfig;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.webmvc.test.autoconfigure.WebMvcTest;
@@ -15,7 +16,7 @@ import org.springframework.web.bind.annotation.RestController;
 @WebMvcTest(
         controllers = GlobalExceptionHandlerTest.ThrowingController.class,
         properties = "logging.level.com.investsmart.common.exception.GlobalExceptionHandler=OFF")
-@Import(GlobalExceptionHandlerTest.ThrowingController.class)
+@Import({GlobalExceptionHandler.class, GlobalExceptionHandlerTest.ThrowingController.class, SecurityConfig.class})
 class GlobalExceptionHandlerTest {
 
     @Autowired
